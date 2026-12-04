@@ -68,7 +68,7 @@
         "@trezor/utils": "workspace:*",
         "cross-fetch": "^4.0.0",
         "long": "^4.0.0",
-        "protobufjs": "7.4.0",
+        "protobufjs": "7.6.5",
         "usb": "^2.13.0"
     },
     "peerDependencies": {
